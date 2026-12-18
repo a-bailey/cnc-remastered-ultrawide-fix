@@ -53,3 +53,7 @@ To recognise a file, the patcher puts the original constants back in memory and 
 ## Disclaimer
 
 Unofficial. Not affiliated with or endorsed by Electronic Arts or Petroglyph. This repository contains no game files. Use at your own risk.
+
+## License
+
+[MIT](LICENSE). This covers the patcher only, not the game.
